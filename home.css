@@ -1,0 +1,475 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(90deg, black, black);
+}
+
+.navbar {
+    background: linear-gradient(90deg, grey, black);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.2s;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.dropdown .btn {
+    background-color: #ffffff;
+    color: #333;
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.dropdown .btn:hover {
+    background-color: #e9ecef;
+    color: #000;
+}
+
+.dropdown-menu {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    padding: 10px 0;
+}
+
+.dropdown-item {
+    padding: 10px 20px;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.dropdown-item:hover {
+    background: #f1f1f1;
+    color: #007bff;
+}
+
+.navbar.fixed-top {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.box {
+    margin-top: 200px;
+    color: white;
+    transition: transform 0.2s;
+}
+
+.Musician details {
+    margin-top: 50px;
+}
+
+#lead {
+    font-size: 25px;
+}
+
+#head {
+    font-size: 50px;
+}
+
+.btn btn-primary mt-3 {
+    color: rgb(5, 12, 116);
+}
+
+.member {
+    margin-top: 40px;
+}
+
+.about {
+    background-color: white;
+    color: black;
+    border: none;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 300px;
+    width: 1000px;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    padding: 10px 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    transition: transform 0.2s;
+}
+
+.about:hover {
+    transform: scale(1.05);
+}
+
+.body-saran {
+    background: linear-gradient(to top, #481818, black), url(Saran\ index.jpeg) !important;
+    padding-bottom: 700px;
+}
+
+.Saran-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.Saran-box:hover {
+    transform: scale(1.05);
+}
+
+.Z9-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s;
+}
+
+.Z9-box:hover {
+    transform: scale(1.05);
+}
+
+.Z9-body {
+    background: linear-gradient(black, #CA5610) !important;
+    padding-bottom: 700px;
+}
+
+.body-illstick {
+    background: linear-gradient(black, #6550B0) !important;
+    padding-bottom: 700px;
+}
+
+.Illstick-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s;
+}
+
+.Illstick-box:hover {
+    transform: scale(1.05);
+}
+
+.body-PinkFloyd {
+    background: linear-gradient(black, #3E413C) !important;
+    padding-bottom: 700px;
+}
+
+.PinkFloyd-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s;
+}
+
+.PinkFloyd-box:hover {
+    transform: scale(1.05);
+}
+
+.body-Radiohead {
+    background: linear-gradient(black, #F6673A) !important;
+    padding-bottom: 700px;
+}
+
+.Radiohead-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s;
+}
+
+.Radiohead-box:hover {
+    transform: scale(1.05);
+}
+
+.body-Deftones {
+    background: linear-gradient(black, #D5B371) !important;
+    padding-bottom: 700px;
+}
+
+.Deftones-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s;
+}
+
+.Deftones-box:hover {
+    transform: scale(1.05);
+}
+
+.body-Decalius {
+    background: linear-gradient(black, #3E413C) !important;
+    padding-bottom: 700px;
+}
+
+.Decalius-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s
+}
+
+.Decalius-box:hover {
+    transform: scale(1.05);
+}
+
+.body-p9d {
+    background: linear-gradient(black, #010006) !important;
+    padding-bottom: 700px;
+}
+
+.p9d-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s
+}
+
+.p9d-box:hover {
+    transform: scale(1.05);
+}
+
+.body-4bang {
+    background: linear-gradient(#000, #210601) !important;
+    padding-bottom: 700px;
+}
+
+.bang-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s
+}
+
+.bang-box:hover {
+    transform: scale(1.05);
+}
+
+.theweekend-box {
+    background-color: #000;
+    border-radius: 1rem;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    transition: transform 0.2s
+}
+
+.theweekend-box:hover {
+    transform: scale(1.05);
+}
+
+.theweekend-body {
+    background: linear-gradient(black, #103A4A) !important;
+    padding-bottom: 700px;
+}
+
+.Saran-img img,
+.P9D-img img,
+.Illslick-img img,
+.Z9-img img,
+.bang-img img,
+.theweekend-img img,
+.Decalius-img img,
+.Deftones-img img,
+.Radiohead-img img {
+    width: 600px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+    margin-right: auto;
+}
+
+.carousel-inner img {
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 20px;
+    display: block;
+}
+
+.carousel {
+    position: relative;
+}
+
+.arrow {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 950px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 40px;
+    pointer-events: none;
+}
+
+.arrow button {
+    pointer-events: auto;
+}
+
+.carousel-item-saran img,
+.carousel-item-theweekend img,
+.carousel-item-Z9 img,
+.carousel-item-P9D img,
+.carousel-item-Illslick img,
+.carousel-item-4bang img,
+.carousel-item-Decalius img,
+.carousel-item-Radiohead img,
+.carousel-item-deftones img,
+.carousel-item-4bang img {
+    margin-top: 150px;
+    width: 800px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: transform 0.2s;
+}
+
+.carousel-item-deftones {
+    background: linear-gradient(black, #D5B371) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item-Radiohead {
+    background: linear-gradient(black, #F6673A) !important;
+    padding-bottom: 650px;
+}
+
+
+.carousel-item-Decalius {
+    background: linear-gradient(black, #3E413C) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item-Z9 {
+    background: linear-gradient(black, #CA5610) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item-4bang {
+    background: linear-gradient(black, #210601) !important;
+    padding-bottom: 650px;
+
+}
+
+.carousel-item-Illslick {
+    background: linear-gradient(black, #6550B0) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item-4bang {
+    background: linear-gradient(black, #3B2F19) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item-saran {
+    background: linear-gradient(black, #481818) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item-theweekend {
+    background: linear-gradient(black, #103A4A) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item-P9D {
+    background: linear-gradient(black, #010006) !important;
+    padding-bottom: 650px;
+}
+
+.carousel-item img:hover {
+    transform: scale(1.05);
+}
+
+.gallery-row {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    margin-top: 100px;
+}
+
+.gallery-row img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.2s;
+}
+
+.gallery-row img:hover {
+    transform: scale(1.05);
+}
+
+.album {
+    color: white;
+}
+
+.music {
+    color: white;
+    text-align: center;
+    align-items: center;
+    margin-top: 170px;
+    transition: transform 0.2s
+}
+
+.music:hover {
+    transform: scale(1.05);
+}
